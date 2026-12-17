@@ -1,40 +1,26 @@
 # Andre Vaquero
 
-I'm a math teacher who builds software. I've taught since 2017: five years at Gibbs High School in St. Petersburg, FL,
-two years as a math adjunct at St. Petersburg College, and now one-on-one courses online at Fusion Global Academy. I also
-run Math Rescue, my online tutoring business. I built its site on WordPress and set up its booking and client portal.
+I build software for evaluating AI coding agents and running small businesses. I care about making decisions easy to inspect and results easy to verify.
 
-"Designed by a mathematician, with the consideration of an educator." That's how I build.
+## Selected projects
 
-## What I build
+- **Battle Bench** — A benchmark for AI coding agents. Agents write JavaScript tank controllers, study match records and revise their strategies between rounds. The Rust engine can replay a battle and check every output file byte for byte. Scripts run in WebAssembly with execution limits. Not on GitHub yet: the repo goes public with version 1.
+- **[Fusion](https://github.com/avaquero1/Fusion)** — A desktop app that sends a question to multiple AI models, evaluates their answers and combines them into one response. Built with Rust, Tauri and React.
+- **[DialDesk](https://github.com/avaquero1/dialdesk)** — An unfinished hackathon prototype for prediction-market research. Its Rust calculation engine shows how it derives each number. Every web read runs in a disposable sandbox.
 
-I build by directing AI coding agents. I write the plan and the acceptance criteria. The agents write the code and the
-tests, and nothing merges until the full test suite passes.
+## Other software
 
-- **A transportation management system** for a trucking business: dispatch, a mobile web app for drivers, and billing. I built
-  the first version in two weeks, with 4,700+ automated tests. To test it, AI agents played the owner, the dispatcher,
-  payroll and the drivers through a 21-day simulated rollout.
-- **Custom CRMs** for small businesses, such as a quote-request form with an admin dashboard for leads.
-- **A multi-agent AI system** that runs across my Linux PC and my Android phone. Each worker does one step of a plan and
-  leaves a handoff note for the next one.
+- **Transportation management** — I built dispatch, driver and billing software for a trucking business. AI agents tested the workflows through a simulated 21-day rollout covering four business roles.
+- **Agent orchestration** — I built a system that coordinates work across my Linux desktop and Android phone. Each worker leaves a handoff note for the next.
+- **[Orb-Scanner](https://github.com/avaquero1/Orb-Scanner)** — Opening-range breakout tracking using a collaborator's backtest data. Windows release page.
+- **[Trading-Cockpit](https://github.com/avaquero1/Trading-Cockpit)** — A stock and ETF dashboard with AI-generated news summaries. Windows release page.
 
-Most of this code is client work or private, so it isn't public here.
+## How I work
 
-## Public projects
+I write the implementation plan and acceptance criteria. I direct AI coding agents to write code and tests. The full test suite must pass before anything merges.
 
-- [Fusion](https://github.com/avaquero1/Fusion): a desktop chat with several AI models at once. A panel answers, a judge
-  weighs the answers, and a synthesizer writes the result. Rust, Tauri and React.
-- [DialDesk](https://github.com/avaquero1/dialdesk): an unfinished prototype, submitted to the Vultr: Agent Rush hackathon
-  (November 2026). A research board for prediction-market trading. The parts worth a look: a Rust math engine with no
-  network that shows how it got every number, a guard that blocks advice words like "buy", and a throwaway sandbox for
-  every web read.
-- [Orb-Scanner](https://github.com/avaquero1/Orb-Scanner): a Windows app that tracks opening-range breakouts through the
-  trading session. It's built on a friend's backtest data, shared with permission, so it's a team project.
-- [Trading-Cockpit](https://github.com/avaquero1/Trading-Cockpit): an insight tool, just something you look at. It shows a
-  few stocks and ETFs on gauges, with AI-powered news about what you're tracking. It never places a trade.
+## Background
 
-Orb-Scanner and Trading-Cockpit are release pages with Windows installers.
-
-## Find me
+I've taught math since 2017. Teaching one-on-one at Fusion Global Academy gives me daily practice explaining difficult ideas clearly. I also run Math Rescue, my online tutoring business.
 
 [vaquerothe.dev](https://vaquerothe.dev) · [LinkedIn](https://www.linkedin.com/in/andre-vaquero)
