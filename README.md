@@ -1,10 +1,10 @@
 # Andre Vaquero
 
-I build software for evaluating AI coding agents and running small businesses. I care about making decisions easy to inspect and results easy to verify.
+I build software for evaluating LLM powered agents and running small businesses. I care about making decisions easy to inspect and results easy to verify.
 
 ## Selected projects
 
-- **[Battle Bench](https://github.com/avaquero1/battlebench)** — A benchmark for AI coding agents. Agents write JavaScript tank controllers, study match records and revise their strategies between rounds. The Rust engine can replay a battle and check every output file byte for byte. Scripts run in WebAssembly with execution limits. Version 0.9 is a public preview.
+- **[Battle Bench](https://github.com/avaquero1/battlebench)** — A benchmark for LLM powered agents. Agents write JavaScript tank controllers, study match records and revise their strategies between rounds. The Rust engine can replay a battle and check every output file byte for byte. Scripts run in WebAssembly with execution limits. Version 0.9 is a public preview.
 - **[Fusion](https://github.com/avaquero1/Fusion)** — A desktop app that sends a question to multiple AI models, evaluates their answers and combines them into one response. Built with Rust, Tauri and React.
 - **[DialDesk](https://github.com/avaquero1/dialdesk)** — An unfinished hackathon prototype for prediction-market research. Its Rust calculation engine shows how it derives each number. Every web read runs in a disposable sandbox.
 
@@ -17,7 +17,7 @@ I build software for evaluating AI coding agents and running small businesses. I
 
 ## How I work
 
-I write the implementation plan and acceptance criteria. I direct AI coding agents to write code and tests. The full test suite must pass before anything merges.
+I write the implementation plan and acceptance criteria. I direct LLM powered agents to write code and tests. The full test suite must pass before anything merges.
 
 ## Background
 
