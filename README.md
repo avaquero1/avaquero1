@@ -20,7 +20,7 @@ I build software around accumulating data, promoting empiricism and solving comp
 
   It runs headless on Omarchy (Linux) on my own PC, and I drive it through an Android app I built for it. We rarely ever touch the Linux desktop directly. The core is written in Rust.
 
-- **[Orb-Scanner](https://github.com/avaquero1/Orb-Scanner)**: Tracks opening range breakouts using a collaborator's backtest data. Runs on Windows.
+- **[Orb-Scanner](https://github.com/avaquero1/Orb-Scanner)**: Follows a watchlist of stocks and ETFs and marks opening range breakouts. Runs on Windows.
 
 - **[Trading-Cockpit](https://github.com/avaquero1/Trading-Cockpit)**: A stock and ETF dashboard with AI-generated news summaries. Runs on Windows.
 
